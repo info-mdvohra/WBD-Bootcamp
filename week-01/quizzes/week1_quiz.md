@@ -37,11 +37,11 @@
    - C) `1.0`
    - D) `1.5`
 
-6. **[True/False]** Giving 2â€“3 input/output examples inside a prompt is called few-shot prompting.
+6. **[True/False]** Giving 2–3 input/output examples inside a prompt is called few-shot prompting.
 
 7. **[True/False]** Increasing `maxTokens` forces the model to always write longer answers.
 
-8. **[True/False]** In Bedrock, the server remembers chat history automatically â€” you don't need to resend messages.
+8. **[True/False]** In Bedrock, the server remembers chat history automatically — you don't need to resend messages.
 
 9. **[Short Answer]** Give two reasons an enterprise may choose open-weight models over proprietary cloud APIs.
 
