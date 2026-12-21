@@ -1,0 +1,18 @@
+WBD ENTERPRISE AD-SALES BRAND SAFETY & COMPLIANCE POLICY (2026)
+====================================================================
+
+1. Prohibited & Restricted Categories
+- No alcohol or spirits ads may run on youth-oriented programming (TV-Y, TV-Y7, TV-G).
+- Financial services and crypto campaigns require mandatory disclaimer copy approved by Legal.
+- Political advertising is restricted to verified Tier-1 accounts with 14-day advance creative review.
+
+2. Creative & Technical Standards
+- All Connected TV (CTV) and HBO Max Ad-Lite video creatives must be 15s or 30s MP4, 1920x1080, <= -24 LKFS audio loudness.
+- Third-party tracking pixels must use HTTPS and appear on the WBD Approved Vendor List.
+
+3. Data Privacy & PII Rules
+- Never include personally identifiable information (email, phone, SSN, IP) in targeting segments or LLM prompts.
+- All audience segments must be aggregated to a minimum cohort size of 5,000 households.
+
+4. Escalation Contact
+- Brand Safety & Ad Policy Desk: adpolicy-review@wbd-mock.internal

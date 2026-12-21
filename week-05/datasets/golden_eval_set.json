@@ -1,0 +1,92 @@
+[
+  {
+    "id": "EVAL-01",
+    "question": "What is the minimum spend for a Q4 CTV campaign?",
+    "ground_truth": "The minimum spend for a Q4 CTV campaign is $50,000, with a standard flight duration of at least 4 weeks.",
+    "expected_source": "ad_rate_card_2026.pdf, p.3"
+  },
+  {
+    "id": "EVAL-02",
+    "question": "What is the CPM for the Q4 CTV Standard Package?",
+    "ground_truth": "The Q4 CTV Standard Package CPM is $32.00.",
+    "expected_source": "ad_rate_card_2026.pdf, p.3"
+  },
+  {
+    "id": "EVAL-03",
+    "question": "What is the minimum spend for HBO Max Ad-Lite Premium Takeover?",
+    "ground_truth": "The minimum spend for HBO Max Ad-Lite Premium Takeover is $80,000 at a $38.00 CPM.",
+    "expected_source": "ad_rate_card_2026.pdf, p.3"
+  },
+  {
+    "id": "EVAL-04",
+    "question": "What is the household frequency cap for CTV campaigns?",
+    "ground_truth": "The frequency cap is 3 impressions per household per day.",
+    "expected_source": "ad_rate_card_2026.pdf, p.3"
+  },
+  {
+    "id": "EVAL-05",
+    "question": "What is the CPM and minimum spend for Linear Primetime on TNT or TBS?",
+    "ground_truth": "Linear Primetime (TNT / TBS) has a $42.00 CPM and a $75,000 minimum spend.",
+    "expected_source": "ad_rate_card_2026.pdf, p.2"
+  },
+  {
+    "id": "EVAL-06",
+    "question": "What is the minimum spend for Live Sports placements?",
+    "ground_truth": "Live Sports (NBA / MLB / NHL) has a $55.00 CPM and a $100,000 minimum spend.",
+    "expected_source": "ad_rate_card_2026.pdf, p.2"
+  },
+  {
+    "id": "EVAL-07",
+    "question": "What is the CPM for Digital Display and Social Sponsorships?",
+    "ground_truth": "Digital Display & Social Sponsorships have an $18.00 CPM and a $25,000 minimum spend.",
+    "expected_source": "ad_rate_card_2026.pdf, p.2"
+  },
+  {
+    "id": "EVAL-08",
+    "question": "How many business days before flight start is an approved IO required?",
+    "ground_truth": "All bookings require an approved Insertion Order (IO) 10 business days prior to campaign flight start.",
+    "expected_source": "ad_rate_card_2026.pdf, p.1"
+  },
+  {
+    "id": "EVAL-09",
+    "question": "Which measurement standard is included with all linear placements?",
+    "ground_truth": "All linear placements include standard Nielsen measurement.",
+    "expected_source": "ad_rate_card_2026.pdf, p.2"
+  },
+  {
+    "id": "EVAL-10",
+    "question": "Are alcohol ads allowed on TV-Y7 programming?",
+    "ground_truth": "No. Alcohol or spirits ads may not run on youth-oriented programming (TV-Y, TV-Y7, TV-G).",
+    "expected_source": "brand_safety_policy.txt"
+  },
+  {
+    "id": "EVAL-11",
+    "question": "What is required for financial services and crypto campaigns?",
+    "ground_truth": "Financial services and crypto campaigns require mandatory disclaimer copy approved by Legal.",
+    "expected_source": "brand_safety_policy.txt"
+  },
+  {
+    "id": "EVAL-12",
+    "question": "How far in advance must political advertising creatives be submitted for review?",
+    "ground_truth": "Political advertising is restricted to verified Tier-1 accounts with 14-day advance creative review.",
+    "expected_source": "brand_safety_policy.txt"
+  },
+  {
+    "id": "EVAL-13",
+    "question": "What are the video specifications for CTV and HBO Max Ad-Lite creatives?",
+    "ground_truth": "Creatives must be 15s or 30s MP4, 1920x1080 resolution, and <= -24 LKFS audio loudness.",
+    "expected_source": "brand_safety_policy.txt"
+  },
+  {
+    "id": "EVAL-14",
+    "question": "What is the minimum cohort size for audience targeting segments?",
+    "ground_truth": "All audience segments must be aggregated to a minimum cohort size of 5,000 households.",
+    "expected_source": "brand_safety_policy.txt"
+  },
+  {
+    "id": "EVAL-15",
+    "question": "Who should teams contact for brand safety policy escalations?",
+    "ground_truth": "Teams should contact the Brand Safety & Ad Policy Desk at adpolicy-review@wbd-mock.internal.",
+    "expected_source": "brand_safety_policy.txt"
+  }
+]
