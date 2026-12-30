@@ -1,30 +1,25 @@
-# WBD – GenAI & Agentic AI Bootcamp (Module-Wise Monorepo)
+# WBD – GenAI & Agentic AI Bootcamp (3-Week Self-Paced Format)
 
-**Internal & Self-Paced Bootcamp • Beginner-to-Production • Tech & Non-Tech Friendly**  
+**InfoServices Internal & Self-Paced Bootcamp • 2-Week Core Track + Optional Week 3 Capstone • Tech & Non-Tech Friendly**  
 *Prepared by Mohammad Vohra, AI Engineer • AI for everyone*
 
-Welcome to the **WBD – GenAI & Agentic AI Bootcamp**. This curriculum is structured progressively so **non-tech learners** can start with plain-English GenAI, Agentic AI, and Prompt Engineering concepts, and **developers/freshers** can build all the way to AWS Bedrock, RAG, LangChain, LangGraph, MCP, Guardrails, MLflow, and Dockerized FastAPI APIs.
+Welcome to the **WBD – GenAI & Agentic AI Bootcamp**. All **9 parts, 38 lessons, 9 quizzes, and 109 downloadable resources** are preserved intact and cleanly paced into a **compact 3-week self-paced program** (with a **2-week Core / No-Code option**).
 
-> **Interactive Web Tutorial Portal:** Open **[docs/index.html](docs/index.html)** locally (or enable GitHub Pages on `/docs`) for the full **9-part, 38-lesson** interactive reader with SVG diagrams, click-to-reveal **`▶ Try it yourself`** outputs, 9 section quizzes, Light/Dark mode, and 12 accent themes!  
-> **Start Here:** See the complete progressive module map in **[CURRICULUM_INDEX.md](CURRICULUM_INDEX.md)**  
+> **Interactive Web Tutorial Portal:** Open **[docs/index.html](docs/index.html)** locally or visit the live deployment (**[wbd-genai-agentic-bootcamp.onrender.com](https://wbd-genai-agentic-bootcamp.onrender.com)**) for the full **3-week, 9-part, 38-lesson** interactive reader, live Guardrailed AI Playground, and Downloads Hub!  
+> **Start Here:** See the complete 3-week module map in **[CURRICULUM_INDEX.md](CURRICULUM_INDEX.md)**  
 > **New to Python/Setup?** Follow **[course-launch/00_environment_setup.md](course-launch/00_environment_setup.md)**
 
 ---
 
-## Progressive Learning Path
+## 3-Week Progressive Learning Path (All Content Preserved)
 
-| Stage | Focus | Audience | Folder |
+| Week | Parts & Focus | Audience | Repo Folders |
 | :---: | :--- | :--- | :--- |
-| **Stage 1** | **GenAI, LLMs & Prompt Engineering** (`M1`–`M3`) | Everyone (No-Code) | [`week-01/`](week-01/README.md) |
-| **Stage 2** | **Python Prerequisites, Pydantic & Setup** (`M0`) | Beginners & Freshers | [`week-00-python-and-setup/`](week-00-python-and-setup/README.md) |
-| **Stage 3** | **AWS Bedrock `converse()` & Databricks** (`M4`) | Guided Code | [`week-01/`](week-01/README.md) |
-| **Stage 4** | **Embeddings, Vector DBs & Enterprise RAG** (`M5`–`M8`) | Guided Code | [`week-02/`](week-02/README.md) |
-| **Stage 5** | **AI Agents, `@tool` & Memory (LangChain)** (`M9`–`M12`) | Guided Code | [`week-03/`](week-03/README.md) |
-| **Stage 6** | **Multi-Agent Systems (LangGraph) & MCP** (`M13`–`M16`) | Builder Track | [`week-04/`](week-04/README.md) |
-| **Stage 7** | **Evaluation (RAGAS), Guardrails & MLflow** (`M17`–`M20`) | Builder Track | [`week-05/`](week-05/README.md) |
-| **Stage 8** | **AWS Bedrock & Cloud Stack (IAM, Streaming, S3 KB, Lambda, ECR/ECS)** | Builder Track | [`aws-bedrock-deep-dive/`](aws-bedrock-deep-dive/README.md) |
-| **Stage 9** | **3 Real-World Mini Projects** | Builder Track | [`projects/`](projects/README.md) |
-| **Stage 10** | **Capstone: FastAPI + Docker + AWS ECR + Demo Day** (`M21`–`M24`) | Builder Track | [`week-06-capstone/`](week-06-capstone/README.md) |
+| **Week 1** | **Parts 1–2:** GenAI & Agentic AI Foundations (`M1`–`M3`, No-Code) + Python/Pydantic Setup + AWS Bedrock `converse()` & CLI Chatbot | Everyone (No-Code + Guided Code) | [`week-00-python-and-setup/`](week-00-python-and-setup/README.md) · [`week-01/`](week-01/README.md) |
+| **Week 2** | **Parts 3–5:** Enterprise RAG (Titan V2, FAISS / Databricks VS), LangChain ReAct Agents, LangGraph Multi-Agent & FastMCP Server | **2-Week Core Completes Here** | [`week-02/`](week-02/README.md) · [`week-03/`](week-03/README.md) · [`week-04/`](week-04/README.md) |
+| **Week 3** | **Parts 6–9:** Loop Engineering, PII & Bedrock Guardrails, RAGAS, Unity Catalog, MLflow, AWS Bedrock Cloud Stack (IAM, Streaming, S3 KB, Lambda, ECR/ECS), 3 Mini-Projects & FastAPI/Docker Capstone | Builder / Optional Capstone Track | [`week-05/`](week-05/README.md) · [`aws-bedrock-deep-dive/`](aws-bedrock-deep-dive/README.md) · [`projects/`](projects/README.md) · [`week-06-capstone/`](week-06-capstone/README.md) |
+
+*(Existing folder names `week-00` through `week-06-capstone` are kept unchanged so no links, downloads, or tests break.)*
 
 ---
 

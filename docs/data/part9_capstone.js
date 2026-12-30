@@ -114,7 +114,7 @@ tests/test_api.py::test_ask_with_mocked_bedrock_and_pii_redaction PASSED [100%]
       readTime: "12 min",
       track: "nocode",
       lead: "Graduation brings together a working enterprise demo (10 min live + 5 min Q&A), a 100-point scoring rubric, and a 2-week certification prep roadmap for Databricks and AWS.",
-      stamp: "Last updated: Dec 2026 · Final Graduation & Career Next Steps",
+      stamp: "Last updated: Dec 2026 · End of Week 3 · Final Graduation & Career Next Steps",
       bridge: "You have made it all the way from Lesson 00 to Lesson 37! Here is how teams choose a Capstone track, score against the 100-point rubric, and turn this bootcamp into official AWS & Databricks certifications.",
       sections: [
         {

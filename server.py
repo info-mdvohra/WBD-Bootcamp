@@ -158,6 +158,7 @@ def health_check():
         "status": "ok",
         "bedrock_configured": _has_aws_credentials(),
         "aws_region": AWS_REGION,
+        "weeks": 3,
         "parts": 9,
         "lessons": 38,
         "quizzes": 9,

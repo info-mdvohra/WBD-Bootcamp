@@ -16,7 +16,7 @@ window.BOOTCAMP_DIAGRAMS = {
         <!-- Row 1: Parts 1 to 3 -->
         <rect x="16" y="16" width="224" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
         <rect x="16" y="16" width="224" height="32" rx="10" fill="#0f3057"/>
-        <text x="128" y="37" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">1. Foundations (No-Code)</text>
+        <text x="128" y="37" text-anchor="middle" fill="#fff" font-size="11.2" font-weight="700">W1 · 1. Foundations (No-Code)</text>
         <text x="28" y="66" fill="#334155" font-size="10.5">00–02 GenAI &amp; How LLMs Work</text>
         <text x="28" y="86" fill="#334155" font-size="10.5">03 GenAI vs Agents vs Agentic AI</text>
         <text x="28" y="106" fill="#334155" font-size="10.5">04 Prompt Engineering Mastery</text>
@@ -26,7 +26,7 @@ window.BOOTCAMP_DIAGRAMS = {
 
         <rect x="268" y="16" width="224" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
         <rect x="268" y="16" width="224" height="32" rx="10" fill="#1e6091"/>
-        <text x="380" y="37" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">2. Python &amp; AWS Bedrock</text>
+        <text x="380" y="37" text-anchor="middle" fill="#fff" font-size="11.2" font-weight="700">W1 · 2. Python &amp; AWS Bedrock</text>
         <text x="280" y="66" fill="#334155" font-size="10.5">05–06 Setup, Python &amp; Pydantic</text>
         <text x="280" y="86" fill="#334155" font-size="10.5">07 Bedrock Converse &amp; Databricks</text>
         <text x="280" y="106" fill="#334155" font-size="10.5">08–09 JSON &amp; CLI Chatbot Project</text>
@@ -36,7 +36,7 @@ window.BOOTCAMP_DIAGRAMS = {
 
         <rect x="520" y="16" width="224" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
         <rect x="520" y="16" width="224" height="32" rx="10" fill="#0d9488"/>
-        <text x="632" y="37" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">3. Enterprise RAG</text>
+        <text x="632" y="37" text-anchor="middle" fill="#fff" font-size="11.2" font-weight="700">W2 · 3. Enterprise RAG</text>
         <text x="532" y="66" fill="#334155" font-size="10.5">10–11 Why RAG &amp; PDF Chunking</text>
         <text x="532" y="86" fill="#334155" font-size="10.5">12 Titan V2 &amp; FAISS / Databricks VS</text>
         <text x="532" y="106" fill="#334155" font-size="10.5">13–14 Hybrid, Adaptive &amp; Cited RAG</text>
@@ -47,7 +47,7 @@ window.BOOTCAMP_DIAGRAMS = {
         <!-- Row 2: Parts 4 to 6 -->
         <rect x="16" y="216" width="224" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
         <rect x="16" y="216" width="224" height="32" rx="10" fill="#2563eb"/>
-        <text x="128" y="237" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">4. LangChain Agents</text>
+        <text x="128" y="237" text-anchor="middle" fill="#fff" font-size="11.2" font-weight="700">W2 · 4. LangChain Agents</text>
         <text x="28" y="266" fill="#334155" font-size="10.5">15–16 Tool Calling &amp; Pydantic</text>
         <text x="28" y="286" fill="#334155" font-size="10.5">17 Memory &amp; Context Trimming</text>
         <text x="28" y="306" fill="#334155" font-size="10.5">18 Project: ReAct CPM Agent</text>
@@ -57,7 +57,7 @@ window.BOOTCAMP_DIAGRAMS = {
 
         <rect x="268" y="216" width="224" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
         <rect x="268" y="216" width="224" height="32" rx="10" fill="#4f46e5"/>
-        <text x="380" y="237" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">5. LangGraph &amp; MCP</text>
+        <text x="380" y="237" text-anchor="middle" fill="#fff" font-size="11.2" font-weight="700">W2 · 5. LangGraph &amp; MCP</text>
         <text x="280" y="266" fill="#334155" font-size="10.5">19–20 StateGraph &amp; Multi-Agent</text>
         <text x="280" y="286" fill="#334155" font-size="10.5">21 HITL Checkpoints &amp; Debugging</text>
         <text x="280" y="306" fill="#334155" font-size="10.5">22–23 FastMCP &amp; Projects</text>
@@ -67,7 +67,7 @@ window.BOOTCAMP_DIAGRAMS = {
 
         <rect x="520" y="216" width="224" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
         <rect x="520" y="216" width="224" height="32" rx="10" fill="#d97706"/>
-        <text x="632" y="237" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">6. Loops &amp; Guardrails</text>
+        <text x="632" y="237" text-anchor="middle" fill="#fff" font-size="11.2" font-weight="700">W3 · 6. Loops &amp; Guardrails</text>
         <text x="532" y="266" fill="#334155" font-size="10.5">24 Verifiers &amp; Stop Conditions</text>
         <text x="532" y="286" fill="#334155" font-size="10.5">25 PII, Injection &amp; Guardrails</text>
         <text x="532" y="306" fill="#334155" font-size="10.5">26 Project: Safe Harness</text>
@@ -78,7 +78,7 @@ window.BOOTCAMP_DIAGRAMS = {
         <!-- Row 3: Parts 7 to 9 -->
         <rect x="16" y="416" width="224" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
         <rect x="16" y="416" width="224" height="32" rx="10" fill="#7c3aed"/>
-        <text x="128" y="437" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">7. Eval, Governance &amp; MLflow</text>
+        <text x="128" y="437" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">W3 · 7. Eval, Gov &amp; MLflow</text>
         <text x="28" y="466" fill="#334155" font-size="10.5">27 Golden Eval Set &amp; RAGAS</text>
         <text x="28" y="486" fill="#334155" font-size="10.5">28 Databricks Unity Catalog</text>
         <text x="28" y="506" fill="#334155" font-size="10.5">29 MLflow LLMOps Tracking</text>
@@ -88,7 +88,7 @@ window.BOOTCAMP_DIAGRAMS = {
 
         <rect x="268" y="416" width="224" height="162" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8"/>
         <rect x="268" y="416" width="224" height="32" rx="10" fill="#ea580c"/>
-        <text x="380" y="437" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">8. AWS Bedrock &amp; Cloud</text>
+        <text x="380" y="437" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">W3 · 8. AWS Bedrock &amp; Cloud</text>
         <text x="280" y="466" fill="#334155" font-size="10.5">30–31 IAM, Streaming &amp; Caching</text>
         <text x="280" y="486" fill="#334155" font-size="10.5">32–33 S3 KB, Agents &amp; Lambda</text>
         <text x="280" y="506" fill="#334155" font-size="10.5">34–35 Guardrails API, ECR/ECS/CW</text>
@@ -98,7 +98,7 @@ window.BOOTCAMP_DIAGRAMS = {
 
         <rect x="520" y="416" width="224" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
         <rect x="520" y="416" width="224" height="32" rx="10" fill="#059669"/>
-        <text x="632" y="437" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">9. Production Capstone</text>
+        <text x="632" y="437" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">W3 · 9. Production Capstone</text>
         <text x="532" y="466" fill="#334155" font-size="10.5">36 FastAPI, Docker, ECR &amp; Pytest</text>
         <text x="532" y="486" fill="#334155" font-size="10.5">37 Demo Day, 100-Pt Rubric &amp;</text>
         <text x="532" y="504" fill="#334155" font-size="10.5">    AWS / Databricks Certs</text>

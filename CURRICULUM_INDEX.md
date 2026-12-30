@@ -1,6 +1,10 @@
-# Master Module-Wise Curriculum Index (Tech & Non-Tech Friendly)
+# Master 3-Week Curriculum Index (All Content Preserved · Tech & Non-Tech Friendly)
 
-This bootcamp is designed in a **progressive, step-by-step order**: starting with **plain-English concepts and prompting (zero coding required)**, then gently introducing **Python, AWS Bedrock, RAG, Agent Frameworks (LangChain & LangGraph), MCP, Guardrails, MLflow, and Docker**.
+All **9 Parts, 38 Lessons, 9 Quizzes, and 109 Downloadable Resources** are structured cleanly into a **3-Week Self-Paced Format** (**2-Week Core Track** + optional **Week 3 Production & Capstone Track**) — starting with **plain-English concepts and prompting (zero coding required)** and progressing through **Python, AWS Bedrock, RAG, LangChain, LangGraph, MCP, Guardrails, MLflow, AWS Cloud, and Docker**.
+
+> **Week 1 (Parts 1–2, Lessons `00`–`09`):** Foundations, Prompting, Python/Pydantic & AWS Bedrock  
+> **Week 2 (Parts 3–5, Lessons `10`–`23`):** Enterprise RAG, LangChain Agents, LangGraph Multi-Agent & FastMCP *(2-Week Core Completes Here)*  
+> **Week 3 (Parts 6–9, Lessons `24`–`37`):** Loop Engineering, Guardrails, RAGAS/MLflow, AWS Cloud Stack, Projects & Capstone
 
 ### Track Tags
 - **`[Everyone / No-Code]`** — Plain-English slides, concepts, and prompting; ideal for non-tech teams, managers, and beginners.

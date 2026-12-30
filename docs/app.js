@@ -192,7 +192,18 @@
     const lessons = window.BOOTCAMP_DATA.lessons;
 
     let html = "";
+    let lastWeek = null;
+    const WEEK_LABELS = {
+      "part-1": { label: "Week 1", sub: "Foundations & Bedrock" },
+      "part-3": { label: "Week 2", sub: "RAG, Agents & MCP" },
+      "part-6": { label: "Week 3", sub: "Prod, AWS & Capstone" },
+    };
     parts.forEach((part) => {
+      if (WEEK_LABELS[part.id]) {
+        const w = WEEK_LABELS[part.id];
+        html += `<div class="week-divider"><span>${escapeHtml(w.label)}</span><span class="week-divider-sub">${escapeHtml(w.sub)}</span></div>`;
+        lastWeek = w.label;
+      }
       const doneInPart = part.lessonIds.filter((id) => state.completed.has(id)).length;
       const totalInPart = part.lessonIds.length;
       const isCollapsed = state.collapsedParts.has(part.id);
@@ -283,14 +294,14 @@
               <img src="assets/infoservices-logo.png" alt="InfoServices — Intelligence. Impact." class="hero-logo" />
               <span class="hero-badge">
                 <span class="status-dot" aria-hidden="true"></span>
-                INTERNAL EMPLOYEE BOOTCAMP · AI FOR EVERYONE
+                3-WEEK SELF-PACED BOOTCAMP · 2-WEEK CORE TRACK
               </span>
             </div>
             <h1>WBD – GenAI &amp; Agentic AI Bootcamp</h1>
-            <p class="hero-subtitle">From plain-English LLM foundations and prompt engineering to AWS Bedrock, Enterprise RAG, LangGraph multi-agent workflows, FastMCP, Guardrails, MLflow, and Dockerized FastAPI deployment.</p>
+            <p class="hero-subtitle">A compact, self-paced <strong>2–3 week program</strong> (all 38 lessons intact): start with no-code GenAI &amp; Prompting in Week 1, build RAG, Agents &amp; LangGraph/MCP in Week 2, and optionally complete Guardrails, AWS Cloud &amp; FastAPI/Docker Capstone in Week 3.</p>
             <div class="hero-stats">
-              <div class="hero-stat"><span class="hero-stat-val">9 Parts</span><span class="hero-stat-label">No-Code to Cloud</span></div>
-              <div class="hero-stat"><span class="hero-stat-val">38 Lessons</span><span class="hero-stat-label">Interactive Guides</span></div>
+              <div class="hero-stat"><span class="hero-stat-val">3 Weeks</span><span class="hero-stat-label">2-Wk Core + Wk 3 Lab</span></div>
+              <div class="hero-stat"><span class="hero-stat-val">38 Lessons</span><span class="hero-stat-label">9 Structured Parts</span></div>
               <div class="hero-stat"><span class="hero-stat-val">9 Quizzes</span><span class="hero-stat-label">45 Self-Checks</span></div>
               <div class="hero-stat"><span class="hero-stat-val">109 Files</span><span class="hero-stat-label">Slides, Labs &amp; Code</span></div>
             </div>
