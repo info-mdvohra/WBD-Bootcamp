@@ -5,6 +5,7 @@
 
 Welcome to the **WBD – GenAI & Agentic AI Bootcamp**. This curriculum is structured progressively so **non-tech learners** can start with plain-English GenAI, Agentic AI, and Prompt Engineering concepts, and **developers/freshers** can build all the way to AWS Bedrock, RAG, LangChain, LangGraph, MCP, Guardrails, MLflow, and Dockerized FastAPI APIs.
 
+> **Interactive Web Tutorial Portal:** Open **[docs/index.html](docs/index.html)** locally (or enable GitHub Pages on `/docs`) for the full 8-part, 32-lesson interactive reader with SVG diagrams, click-to-reveal **`▶ Try it yourself`** outputs, 8 section quizzes, Light/Dark mode, and 12 accent themes!  
 > **Start Here:** See the complete progressive module map in **[CURRICULUM_INDEX.md](CURRICULUM_INDEX.md)**  
 > **New to Python/Setup?** Follow **[course-launch/00_environment_setup.md](course-launch/00_environment_setup.md)**
 
