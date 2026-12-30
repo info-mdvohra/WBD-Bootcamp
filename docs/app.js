@@ -11,7 +11,21 @@
     completed: "wbd_genai_completed_v1",
     quizzes: "wbd_genai_quizzes_v1",
     theme: "wbd_genai_theme_v1",
-    accent: "wbd_genai_accent_v1",
+    accent: "wbd_genai_accent_v2",
+  };
+
+  /* Crisp Lucide-style inline SVG icons (no structural emojis) */
+  const ICONS = {
+    bolt: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>',
+    check: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>',
+    x: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
+    play: '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>',
+    chevDown: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>',
+    copy: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>',
+    download: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>',
+    spark: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/></svg>',
+    info: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>',
+    terminal: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>',
   };
 
   const ACCENTS = [
@@ -21,7 +35,7 @@
     { id: "emerald", label: "Emerald", hex: "#059669" },
     { id: "teal",    label: "Teal",    hex: "#0d9488" },
     { id: "cyan",    label: "Cyan",    hex: "#0891b2" },
-    { id: "blue",    label: "Blue",    hex: "#2563eb" },
+    { id: "blue",    label: "InfoServices Blue", hex: "#1d5ca3" },
     { id: "indigo",  label: "Indigo",  hex: "#4f46e5" },
     { id: "violet",  label: "Violet",  hex: "#7c3aed" },
     { id: "fuchsia", label: "Fuchsia", hex: "#c026d3" },
@@ -207,7 +221,7 @@
         html += `
           <li class="nav-item${dimmed ? " dimmed" : ""}">
             <a class="nav-link${isActive ? " active" : ""}${isDone ? " completed" : ""}" href="#lesson/${id}">
-              <span class="step-badge">${isDone && !isActive ? "✓" : id}</span>
+              <span class="step-badge">${isDone && !isActive ? ICONS.check : id}</span>
               <span class="nav-text">
                 <span class="nav-title">${escapeHtml(l.title)}</span>
                 <span class="nav-meta">${escapeHtml(l.readTime)}</span>
@@ -226,7 +240,7 @@
         html += `
           <li class="nav-item">
             <a class="nav-link${isQuizActive ? " active" : ""}${prevScore !== undefined ? " completed" : ""}" href="#quiz/${part.id}">
-              <span class="step-badge" aria-hidden="true">⚡</span>
+              <span class="step-badge" aria-hidden="true">${ICONS.bolt}</span>
               <span class="nav-text">
                 <span class="nav-title">Section quiz</span>
                 <span class="nav-meta">${escapeHtml(quizMeta)}</span>
@@ -260,10 +274,40 @@
 
     let html = "";
 
+    // Executive InfoServices Hero Banner on Overview Lesson 00
+    if (id === "00") {
+      html += `
+        <section class="hero-banner" aria-label="InfoServices WBD GenAI and Agentic AI Bootcamp">
+          <div class="hero-inner">
+            <div class="hero-top-row">
+              <img src="assets/infoservices-logo.png" alt="InfoServices — Intelligence. Impact." class="hero-logo" />
+              <span class="hero-badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                INTERNAL EMPLOYEE BOOTCAMP · AI FOR EVERYONE
+              </span>
+            </div>
+            <h1>WBD – GenAI &amp; Agentic AI Bootcamp</h1>
+            <p class="hero-subtitle">From plain-English LLM foundations and prompt engineering to AWS Bedrock, Enterprise RAG, LangGraph multi-agent workflows, FastMCP, Guardrails, MLflow, and Dockerized FastAPI deployment.</p>
+            <div class="hero-stats">
+              <div class="hero-stat"><span class="hero-stat-val">9 Parts</span><span class="hero-stat-label">No-Code to Cloud</span></div>
+              <div class="hero-stat"><span class="hero-stat-val">38 Lessons</span><span class="hero-stat-label">Interactive Guides</span></div>
+              <div class="hero-stat"><span class="hero-stat-val">9 Quizzes</span><span class="hero-stat-label">45 Self-Checks</span></div>
+              <div class="hero-stat"><span class="hero-stat-val">109 Files</span><span class="hero-stat-label">Slides, Labs &amp; Code</span></div>
+            </div>
+            <div class="hero-actions">
+              <a href="#lesson/01" class="hero-btn-primary">Start Learning →</a>
+              <a href="#playground" class="hero-btn-secondary">${ICONS.spark}<span>Try AI Playground</span></a>
+              <a href="#downloads" class="hero-btn-secondary">${ICONS.download}<span>Download Kit</span></a>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
     // 1. Title Row + Share Button
     html += `
       <div class="title-row">
-        <h1>${escapeHtml(lesson.title)}</h1>
+        ${id === "00" ? `<h2>Course Overview &amp; Learning Path</h2>` : `<h1>${escapeHtml(lesson.title)}</h1>`}
         <div class="share-wrap">
           <button type="button" class="share-btn" id="shareBtn" aria-expanded="false">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
@@ -320,7 +364,7 @@
           <div class="code-block">
             <div class="code-bar">
               <span class="code-lang">${escapeHtml(lang)}</span>
-              <button type="button" class="copy-btn" data-copy-idx="sec-${sIdx}">Copy</button>
+              <button type="button" class="copy-btn" data-copy-idx="sec-${sIdx}">${ICONS.copy}<span>Copy</span></button>
             </div>
             <pre class="code-pre" id="code-sec-${sIdx}"><code>${highlightCode(sec.code.content, lang)}</code></pre>
           </div>
@@ -335,16 +379,16 @@
               <div class="ex-bar-left">
                 <span class="ex-tag">EXAMPLE</span>
                 ${ex.needsAws ? `
-                  <span class="api-badge" tabindex="0">ⓘ AWS BEDROCK
+                  <span class="api-badge" tabindex="0">${ICONS.info}<span>AWS BEDROCK</span>
                     <span class="api-tooltip">This example calls AWS Bedrock via your .env sandbox credentials. Click "Try it yourself" below to inspect the authentic captured output immediately.</span>
                   </span>` : ""}
                 <span class="ex-caption">${escapeHtml(ex.caption || "")}</span>
               </div>
-              <button type="button" class="copy-btn" data-copy-idx="ex-${sIdx}">Copy</button>
+              <button type="button" class="copy-btn" data-copy-idx="ex-${sIdx}">${ICONS.copy}<span>Copy</span></button>
             </div>
             <pre class="code-pre" id="code-ex-${sIdx}"><code>${highlightCode(ex.code, lang)}</code></pre>
             <div class="ex-run">
-              <button type="button" class="run-btn" data-toggle-out="out-${sIdx}" aria-expanded="false">▶ Try it yourself</button>
+              <button type="button" class="run-btn" data-toggle-out="out-${sIdx}" aria-expanded="false">${ICONS.play}<span>Try it yourself</span></button>
               <span class="run-hint">Click to reveal authentic captured output</span>
             </div>
             <div class="ex-out hidden" id="out-${sIdx}">
@@ -402,7 +446,7 @@
     if (lesson.tryIt && lesson.tryIt.length) {
       html += `
         <div class="tryit-card">
-          <h2>Try it yourself</h2>
+          <h2>${ICONS.terminal}<span>Try it yourself</span></h2>
           <ol>${lesson.tryIt.map((item) => `<li>${item}</li>`).join("")}</ol>
         </div>
       `;
@@ -480,14 +524,14 @@
       });
     });
 
-    // ▶ Try it yourself output toggles
+    // Try it yourself output toggles
     document.querySelectorAll(".run-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         const target = document.getElementById(btn.dataset.toggleOut);
         if (!target) return;
         const isHidden = target.classList.toggle("hidden");
         btn.setAttribute("aria-expanded", String(!isHidden));
-        btn.textContent = isHidden ? "▶ Try it yourself" : "▾ Hide output";
+        btn.innerHTML = isHidden ? `${ICONS.play}<span>Try it yourself</span>` : `${ICONS.chevDown}<span>Hide output</span>`;
       });
     });
 
@@ -579,8 +623,8 @@
               let cls = "quiz-opt";
               let badge = letters[i];
               if (qs.answered) {
-                if (i === q.answer) { cls += " correct"; badge = "✓"; }
-                else if (i === qs.chosen) { cls += " wrong"; badge = "✗"; }
+                if (i === q.answer) { cls += " correct"; badge = ICONS.check; }
+                else if (i === qs.chosen) { cls += " wrong"; badge = ICONS.x; }
               }
               return `
                 <button type="button" class="${cls}" data-opt="${i}" ${qs.answered ? "disabled" : ""}>
@@ -722,7 +766,7 @@
     const out = document.getElementById("pgOut");
 
     async function runAsk(question) {
-      out.innerHTML = `<div class="pg-result"><p>Running guardrails &amp; querying assistant...</p></div>`;
+      out.innerHTML = `<div class="pg-result" role="status"><div class="typing-indicator" aria-label="Thinking"><span></span><span></span><span></span></div><p style="margin:6px 0 0;font-size:13px;color:var(--text-muted);">Running input guardrails &amp; querying assistant...</p></div>`;
       try {
         const resp = await fetch("/api/ask", {
           method: "POST",
@@ -818,7 +862,7 @@
                 <span class="dl-name">${escapeHtml(it.name)}</span>
                 <span class="dl-path">${escapeHtml(it.path)}</span>
               </span>
-              <span class="dl-size">${escapeHtml(it.size_kb)} KB ↓</span>
+              <span class="dl-size">${escapeHtml(it.size_kb)} KB ${ICONS.download}</span>
             </a>
           `;
         });
@@ -853,6 +897,11 @@
   function handleRoute() {
     const raw = (window.location.hash || "#lesson/00").replace(/^#/, "");
     const [kind, id] = raw.split("/");
+    const navPg = document.getElementById("navPlayground");
+    const navDl = document.getElementById("navDownloads");
+    if (navPg) navPg.classList.toggle("active", kind === "playground");
+    if (navDl) navDl.classList.toggle("active", kind === "downloads");
+
     if (kind === "playground") {
       state.activeRoute = { type: "playground", id: "playground" };
       renderSidebar();
@@ -895,9 +944,9 @@
   }
 
   function initChrome() {
-    // Restore saved theme & accent
+    // Restore saved theme & accent (default: InfoServices Blue)
     const savedTheme = localStorage.getItem(STORAGE_KEYS.theme) || "light";
-    const savedAccent = localStorage.getItem(STORAGE_KEYS.accent) || "emerald";
+    const savedAccent = localStorage.getItem(STORAGE_KEYS.accent) || "blue";
     applyTheme(savedTheme);
 
     // Populate 12 accent swatches
@@ -917,7 +966,8 @@
     const accentPopover = document.getElementById("accentPopover");
     accentToggle.addEventListener("click", (e) => {
       e.stopPropagation();
-      accentPopover.classList.toggle("hidden");
+      const open = accentPopover.classList.toggle("hidden") === false;
+      accentToggle.setAttribute("aria-expanded", String(open));
     });
 
     // Theme toggle
@@ -951,7 +1001,11 @@
     document.querySelectorAll(".filter-chip").forEach((chip) => {
       chip.addEventListener("click", () => {
         state.trackFilter = chip.dataset.track;
-        document.querySelectorAll(".filter-chip").forEach((c) => c.classList.toggle("active", c === chip));
+        document.querySelectorAll(".filter-chip").forEach((c) => {
+          const active = c === chip;
+          c.classList.toggle("active", active);
+          c.setAttribute("aria-pressed", String(active));
+        });
         renderSidebar();
       });
     });

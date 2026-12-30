@@ -14,6 +14,7 @@ client = TestClient(app)
 def test_portal_homepage_served():
     res = client.get("/")
     assert res.status_code == 200
+    assert "InfoServices" in res.text
     assert "WBD GenAI &amp; Agentic AI" in res.text
 
 
