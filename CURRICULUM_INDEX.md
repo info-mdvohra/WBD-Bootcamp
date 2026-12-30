@@ -83,4 +83,15 @@ All **9 Parts, 38 Lessons, 9 Quizzes, and 109 Downloadable Resources** are struc
 | :--- | :--- | :--- |
 | **Mini-Projects 1–3** | Autonomous Research Agent, CSV Campaign Analyst, Code-Review Multi-Agent | [`projects/`](projects/README.md) |
 | **M21–M24 (Capstone)** | FastAPI REST API + Docker + `pytest` + 100-Point Demo Day | [`week-06-capstone/`](week-06-capstone/README.md) |
-| **Course Launch Kit** | Module 0 Setup, FAQ, Udemy Storefront, Promo Script, Scripts, Rubric | [`course-launch/`](course-launch/udemy_landing_page.md) |
+| **Course Launch Kit** | Module 0 Setup, FAQ, Udemy Storefront, Promo Script, Scripts, Rubric & Official References | [`course-launch/`](course-launch/udemy_landing_page.md) |
+
+---
+
+## Scope Prioritization
+- **Must-Learn Topics (Core Scope):** LLM fundamentals & prompt engineering · Embeddings & vector databases · RAG architecture & implementation · LangChain · Function calling & tool integration · LangGraph · Multi-agent systems · MCP · LLM evaluation & RAGAS · Guardrails & LLMOps.
+- **Awareness / Optional Topics (Post-Bootcamp):** LLM fine-tuning · Advanced model training · CrewAI & AutoGen · Advanced multi-agent patterns · Advanced LLMOps · Kubernetes deployment · Advanced model optimization.
+
+## Reference Materials & Programme Philosophy
+- **Official Documentation Links:** [`course-launch/official_references.md`](course-launch/official_references.md)
+- **Recorded Video Scripts (ready to record post-approval):** [`course-launch/instructor_scripts_M1_M24.md`](course-launch/instructor_scripts_M1_M24.md)
+- **Programme Philosophy:** *Learn the concepts. Implement the solution. Understand the architecture. Demonstrate a working application.*

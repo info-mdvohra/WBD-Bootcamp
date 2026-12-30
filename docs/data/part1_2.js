@@ -28,7 +28,7 @@
       track: "nocode",
       lead: "A compact, self-paced 2–3 week internal bootcamp (all 9 parts & 38 lessons preserved) that takes non-technical teams, freshers, and engineers from LLM fundamentals to a guardrailed, Dockerized AWS Bedrock & Databricks Agentic AI application.",
       stamp: "Last updated: Dec 2026 · 3-Week Self-Paced Format (2-Week Core Track) · AWS Bedrock · LangChain · LangGraph · Databricks",
-      bridge: "Every lesson on this site follows one calm, predictable format: a plain-English definition first, a clean architecture diagram, focused code blocks paired with real captured outputs you can reveal with one click, a comparison table, a production Watch out note, and low-friction Try it yourself exercises.",
+      bridge: "<strong>Programme Philosophy:</strong> <em>Learn the concepts. Implement the solution. Understand the architecture. Demonstrate a working application.</em> Every lesson follows one calm, predictable format: plain-English definition, clean diagram, focused snippets paired with click-to-reveal outputs, comparison table, Watch out note, and Try it yourself exercises.",
       diagram: "learningPath",
       diagramCaption: "The complete 3-Week, 9-Part, 38-lesson learning path (W1 = Foundations & Bedrock, W2 = RAG, Agents & MCP, W3 = Guardrails, Eval, AWS Cloud & Capstone). Nothing removed — structured cleanly so learners can invest their time productively.",
       sections: [
@@ -51,13 +51,24 @@
           ],
         },
         {
+          heading: "Scope prioritization: Must-Learn vs. Awareness / Optional",
+          table: {
+            headers: ["Tier", "Topics Included"],
+            rows: [
+              ["<strong>Must-Learn (Core Bootcamp Scope)</strong>", "LLM fundamentals &amp; prompt engineering · Embeddings &amp; vector databases · RAG architecture &amp; implementation · LangChain · Function calling &amp; tool integration · LangGraph · Multi-agent systems · MCP · LLM evaluation &amp; RAGAS · Guardrails &amp; LLMOps"],
+              ["<strong>Awareness / Optional (Post-Bootcamp)</strong>", "LLM fine-tuning · Advanced model training · CrewAI &amp; AutoGen · Advanced multi-agent patterns · Advanced LLMOps · Kubernetes deployment · Advanced model optimization"],
+            ],
+          },
+        },
+        {
           heading: "What participants will receive",
           bullets: [
             "<strong>Interactive InfoServices-Branded Portal:</strong> All 9 Parts, 38 bite-sized lessons, Light/Dark mode, 12 accent themes, and browser-saved completion tracking.",
             "<strong>Live Guardrailed AI Playground:</strong> Built-in <code>/api/ask</code> sandbox demonstrating pre-LLM PII redaction (<code>[REDACTED_EMAIL]</code>), prompt-injection blocking, and cited rate-card Q&amp;A.",
-            "<strong>109 Downloadable Resources:</strong> 6 execution plans (PDF), 21 PowerPoint slide decks, 15 Jupyter notebooks, starter &amp; solution labs, AWS IAM/deployment scripts, sample rate-card &amp; policy datasets, and cheat sheets.",
+            "<strong>109+ Downloadable Resources:</strong> 6 execution plans (PDF), 21 PowerPoint slide decks, 15 Jupyter notebooks, starter &amp; solution labs, AWS IAM/deployment scripts, sample rate-card &amp; policy datasets, cheat sheets, and official documentation links.",
             "<strong>9 Interactive Section Quizzes (45 Questions) &amp; 100-Point Rubric:</strong> Instant inline feedback with explanations plus a clear Capstone self-review sheet.",
-            "<strong>Certification Study Roadmap:</strong> Mapped directly to <strong>Databricks Certified Generative AI Engineer Associate</strong> and <strong>AWS Certified AI Practitioner</strong>.",
+            "<strong>Recorded Video Status:</strong> Structured voiceover scripts and recording checklist are ready (<code>course-launch/instructor_scripts_M1_M24.md</code>); topic-wise video recordings will be produced upon programme approval.",
+            "<strong>Certification Study Roadmap:</strong> Foundational preparation mapped to <strong>Databricks Certified Generative AI Engineer Associate</strong> and <strong>AWS Certified AI Practitioner</strong> <em>(not a guarantee of exam readiness)</em>.",
           ],
         },
         {
@@ -96,6 +107,7 @@
       watchOut: "Don't rush straight into multi-agent graphs before understanding temperature, chunk overlap, and stateless message history. Nine out of ten agent bugs in production are actually prompt, chunking, or state-management bugs from Parts 1–3.",
       repoLinks: [
         { label: "Master Syllabus", path: "CURRICULUM_INDEX.md" },
+        { label: "Official Docs & References", path: "course-launch/official_references.md" },
         { label: "Setup Guide", path: "course-launch/00_environment_setup.md" },
         { label: "Troubleshooting FAQ", path: "course-launch/troubleshooting_faq.md" },
       ],

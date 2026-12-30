@@ -1,4 +1,4 @@
-# Week 6 Capstone: 100-Point Evaluation & Self-Review Sheet
+# Capstone Project: 100-Point Evaluation & Self-Review Sheet
 
 **Team / Learner Name:** ___________________________  
 **Capstone Track:** [ ] Track A (Ad-Sales)  [ ] Track B (Content Rights)  [ ] Track C (Enterprise Knowledge Hub)
@@ -13,8 +13,10 @@
 | **6. Documentation & Presentation** | **10** | ___ | Clear `README.md`, `pytest` passing, 10-min demo + Q&A clarity |
 | **TOTAL** | **100** | **___** | **Pass Threshold: 70 / 100** |
 
-## Pre-Demo Graduation Checklist
-- [ ] All core modules (Weeks 1–6) and Labs 1–5 completed
-- [ ] Repository pushed with zero hardcoded AWS/Databricks keys
-- [ ] `pytest tests/test_api.py -v` passes
-- [ ] Backup demo video recorded alongside live slides
+## Completion Criteria Checklist
+- [ ] Completed core self-paced modules (Parts 1–5 for 2-week Core; Parts 1–9 for 3-week Builder)
+- [ ] Completed all five hands-on labs (`lab1`–`lab5`)
+- [ ] Demonstrated understanding of RAG and AI agent concepts (quizzes passed)
+- [ ] Implemented the Capstone project and presented architecture + live working app
+- [ ] Received feedback from an expert or reviewer
+- [ ] Repository pushed with zero hardcoded AWS/Databricks keys (`pytest` passes; backup demo video recorded)

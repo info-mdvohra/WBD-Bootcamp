@@ -141,12 +141,15 @@ tests/test_api.py::test_ask_with_mocked_bedrock_and_pii_redaction PASSED [100%]
         },
         {
           heading: "Post-Bootcamp Certification Roadmap",
+          paragraphs: [
+            "<em>Note: Certification preparation is mapped to official exam objectives. This bootcamp provides foundational preparation, not a guarantee of exam readiness.</em>",
+          ],
           table: {
-            headers: ["Certification", "Priority", "Bootcamp Parts Mapped"],
+            headers: ["Certification", "Priority", "Focus Areas &amp; Bootcamp Parts Mapped"],
             rows: [
-              ["<strong>Databricks Certified Generative AI Engineer Associate</strong>", "Primary", "Parts 3, 5 &amp; 7 (Vector Search, Unity Catalog, MLflow, RAGAS)"],
-              ["<strong>AWS Certified AI Practitioner</strong>", "Core AWS", "Parts 1, 2, 3, 6 &amp; 8 (Bedrock, Knowledge Bases, Agents, Guardrails, IAM)"],
-              ["<strong>AWS Certified Machine Learning Engineer – Associate</strong>", "Advanced AWS", "Parts 3, 7, 8 &amp; 9 (Streaming/Batch, CloudWatch, ECR/ECS/App Runner)"],
+              ["<strong>Databricks Certified Generative AI Engineer Associate</strong>", "Primary", "RAG application development, Vector Search, Foundation Model APIs, Model Serving, MLflow, Evaluation &amp; governance (Parts 3, 5 &amp; 7)"],
+              ["<strong>AWS Certified AI Practitioner</strong>", "Additional", "Bedrock, Foundation Models, Prompting, Guardrails, Responsible AI &amp; IAM (Parts 1, 2, 3, 6 &amp; 8)"],
+              ["<strong>AWS Certified Machine Learning Engineer – Associate</strong>", "Additional", "Pipelines, Streaming/Batch, CloudWatch, FastAPI/Docker &amp; ECR/ECS (Parts 3, 7, 8 &amp; 9)"],
             ],
           },
         },
@@ -156,6 +159,7 @@ tests/test_api.py::test_ask_with_mocked_bedrock_and_pii_redaction PASSED [100%]
         { label: "100-Point Grading Sheet", path: "course-launch/capstone_grading_sheet.md" },
         { label: "Capstone Eval Report", path: "week-06-capstone/eval/eval_report.md" },
         { label: "Certification Roadmap", path: "course-launch/certification_roadmap.md" },
+        { label: "Official Docs & References", path: "course-launch/official_references.md" },
       ],
       tryIt: [
         "Score your own repository honestly against <code>course-launch/capstone_grading_sheet.md</code>.",
