@@ -78,7 +78,7 @@
       track: "guided",
       lead: "Document chunking breaks long PDFs into focused 500–1000 character passages with 10–15% overlap so retrieval stays sharp without slicing critical sentences in half.",
       stamp: "Last updated: Dec 2026 · pypdf · langchain-text-splitters",
-      bridge: "Now let's build Steps 1 and 2 of the Offline Indexing Pipeline: extracting clean text + page metadata from `ad_rate_card_2026.pdf` and splitting it with `RecursiveCharacterTextSplitter`.",
+      bridge: "Now let's build Steps 1 and 2 of the Offline Indexing Pipeline: extracting clean text + page metadata from <code>ad_rate_card_2026.pdf</code> and splitting it with <code>RecursiveCharacterTextSplitter</code>.",
       diagram: "chunkOverlap",
       diagramCaption: "With chunk_size=500 and chunk_overlap=75 (15%), the last 75 characters of Chunk 1 repeat at the start of Chunk 2 so facts on boundaries stay intact.",
       sections: [

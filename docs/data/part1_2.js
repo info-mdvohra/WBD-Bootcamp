@@ -30,7 +30,7 @@
       stamp: "Last updated: Dec 2026 · AWS Bedrock (Converse API) · LangChain · LangGraph · Databricks · Python 3.11+",
       bridge: "Every lesson on this site follows one calm, predictable format: a plain-English definition first, a clean architecture diagram, focused code blocks paired with real captured outputs you can reveal with one click, a comparison table, a production Watch out note, and low-friction Try it yourself exercises.",
       diagram: "learningPath",
-      diagramCaption: "The complete 8-part, 32-lesson learning path — starting completely no-code in Part 1 and finishing with a Dockerized FastAPI Capstone in Part 8.",
+      diagramCaption: "The complete 9-part, 38-lesson learning path — starting completely no-code in Part 1, mastering the full AWS Bedrock & Cloud stack in Part 8, and shipping a Dockerized FastAPI Capstone in Part 9.",
       sections: [
         {
           heading: "What you will build",
@@ -41,7 +41,8 @@
             "<strong>Part 4 (LangChain Agents):</strong> A ReAct agent that autonomously looks up campaign metrics and computes exact CPM/ROAS (<a href=\"#lesson/15\">Lesson 15</a>).",
             "<strong>Part 5 (LangGraph &amp; MCP):</strong> A Researcher → Analyst → Writer multi-agent workflow with Human-in-the-Loop approvals and a custom Python FastMCP server (<a href=\"#lesson/19\">Lesson 19</a>).",
             "<strong>Part 6 &amp; 7 (Guardrails, RAGAS &amp; MLflow):</strong> Pre-LLM PII masking, prompt-injection defense, a 15-question golden evaluation benchmark, Databricks Unity Catalog governance, and MLflow run tracking (<a href=\"#lesson/24\">Lesson 24</a>).",
-            "<strong>Part 8 (Production Capstone):</strong> A FastAPI + Docker service with mocked Bedrock <code>pytest</code> checks and a 100-point Demo Day rubric (<a href=\"#lesson/30\">Lesson 30</a>).",
+            "<strong>Part 8 (AWS Bedrock &amp; Cloud Stack):</strong> IAM least-privilege roles, <code>converse_stream()</code> + prompt caching, S3 Bedrock Knowledge Bases, Bedrock Agents + AWS Lambda, native Guardrails API, and ECR/App Runner/ECS/CloudWatch deployment (<a href=\"#lesson/30\">Lesson 30</a>).",
+            "<strong>Part 9 (Production Capstone):</strong> A FastAPI + Docker service with mocked Bedrock <code>pytest</code> checks and a 100-point Demo Day rubric (<a href=\"#lesson/36\">Lesson 36</a>).",
           ],
         },
         {
@@ -56,7 +57,8 @@
               ["Part 5: LangGraph &amp; MCP", "Builder", "<a href='#lesson/19'>19 LangGraph Essentials</a>, <a href='#lesson/20'>20 Multi-Agent</a>, <a href='#lesson/21'>21 HITL &amp; Debugging</a>, <a href='#lesson/22'>22 FastMCP</a>, <a href='#lesson/23'>23 Multi-Agent Projects</a>"],
               ["Part 6: Loops &amp; Guardrails", "Builder", "<a href='#lesson/24'>24 Loop Engineering</a>, <a href='#lesson/25'>25 PII &amp; Bedrock Guardrails</a>, <a href='#lesson/26'>26 Safe Harness Project</a>"],
               ["Part 7: Eval &amp; LLMOps", "Builder", "<a href='#lesson/27'>27 Golden Set &amp; RAGAS</a>, <a href='#lesson/28'>28 Unity Catalog</a>, <a href='#lesson/29'>29 MLflow Tracking</a>"],
-              ["Part 8: Production Capstone", "Builder", "<a href='#lesson/30'>30 FastAPI, Docker &amp; Pytest</a>, <a href='#lesson/31'>31 Demo Day &amp; Certifications</a>"],
+              ["Part 8: AWS Bedrock &amp; Cloud", "Builder", "<a href='#lesson/30'>30 IAM &amp; Security</a>, <a href='#lesson/31'>31 Streaming &amp; Caching</a>, <a href='#lesson/32'>32 S3 Knowledge Bases</a>, <a href='#lesson/33'>33 Bedrock Agents + Lambda</a>, <a href='#lesson/34'>34 Guardrails API</a>, <a href='#lesson/35'>35 ECR/ECS/App Runner &amp; CloudWatch</a>"],
+              ["Part 9: Production Capstone", "Builder", "<a href='#lesson/36'>36 FastAPI, Docker, ECR &amp; Pytest</a>, <a href='#lesson/37'>37 Demo Day &amp; AWS/Databricks Certs</a>"],
             ],
           },
         },
@@ -690,7 +692,7 @@ Tokens used: 112`,
       track: "guided",
       lead: "Because AWS Bedrock APIs are completely stateless, a multi-turn chatbot remembers earlier turns by storing every user and assistant message in a Python history[] list and resending it on each turn.",
       stamp: "Last updated: Dec 2026 · Week 1 Capstone Deliverable · lab1_solution.py",
-      bridge: "This project combines everything from Parts 1 and 2 — `.env`, `bedrock-runtime`, `converse()`, `temperature`, and token monitoring — into your working Week 1 CLI chatbot.",
+      bridge: "This project combines everything from Parts 1 and 2 — <code>.env</code>, <code>bedrock-runtime</code>, <code>converse()</code>, <code>temperature</code>, and token monitoring — into your working Week 1 CLI chatbot.",
       sections: [
         {
           heading: "How stateless memory actually works",

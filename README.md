@@ -5,7 +5,7 @@
 
 Welcome to the **WBD – GenAI & Agentic AI Bootcamp**. This curriculum is structured progressively so **non-tech learners** can start with plain-English GenAI, Agentic AI, and Prompt Engineering concepts, and **developers/freshers** can build all the way to AWS Bedrock, RAG, LangChain, LangGraph, MCP, Guardrails, MLflow, and Dockerized FastAPI APIs.
 
-> **Interactive Web Tutorial Portal:** Open **[docs/index.html](docs/index.html)** locally (or enable GitHub Pages on `/docs`) for the full 8-part, 32-lesson interactive reader with SVG diagrams, click-to-reveal **`▶ Try it yourself`** outputs, 8 section quizzes, Light/Dark mode, and 12 accent themes!  
+> **Interactive Web Tutorial Portal:** Open **[docs/index.html](docs/index.html)** locally (or enable GitHub Pages on `/docs`) for the full **9-part, 38-lesson** interactive reader with SVG diagrams, click-to-reveal **`▶ Try it yourself`** outputs, 9 section quizzes, Light/Dark mode, and 12 accent themes!  
 > **Start Here:** See the complete progressive module map in **[CURRICULUM_INDEX.md](CURRICULUM_INDEX.md)**  
 > **New to Python/Setup?** Follow **[course-launch/00_environment_setup.md](course-launch/00_environment_setup.md)**
 
@@ -22,8 +22,9 @@ Welcome to the **WBD – GenAI & Agentic AI Bootcamp**. This curriculum is struc
 | **Stage 5** | **AI Agents, `@tool` & Memory (LangChain)** (`M9`–`M12`) | Guided Code | [`week-03/`](week-03/README.md) |
 | **Stage 6** | **Multi-Agent Systems (LangGraph) & MCP** (`M13`–`M16`) | Builder Track | [`week-04/`](week-04/README.md) |
 | **Stage 7** | **Evaluation (RAGAS), Guardrails & MLflow** (`M17`–`M20`) | Builder Track | [`week-05/`](week-05/README.md) |
-| **Stage 8** | **3 Real-World Mini Projects** | Builder Track | [`projects/`](projects/README.md) |
-| **Stage 9** | **Capstone: FastAPI + Docker + Demo Day** (`M21`–`M24`) | Builder Track | [`week-06-capstone/`](week-06-capstone/README.md) |
+| **Stage 8** | **AWS Bedrock & Cloud Stack (IAM, Streaming, S3 KB, Lambda, ECR/ECS)** | Builder Track | [`aws-bedrock-deep-dive/`](aws-bedrock-deep-dive/README.md) |
+| **Stage 9** | **3 Real-World Mini Projects** | Builder Track | [`projects/`](projects/README.md) |
+| **Stage 10** | **Capstone: FastAPI + Docker + AWS ECR + Demo Day** (`M21`–`M24`) | Builder Track | [`week-06-capstone/`](week-06-capstone/README.md) |
 
 ---
 

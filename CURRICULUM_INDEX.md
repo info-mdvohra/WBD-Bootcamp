@@ -64,7 +64,17 @@ This bootcamp is designed in a **progressive, step-by-step order**: starting wit
 | **M19** | Enterprise Security & Databricks Unity Catalog | [`M19_GenAI_Security_and_Governance.pptx`](week-05/slides/M19_GenAI_Security_and_Governance.pptx) | [`llmops_checklist.md`](week-05/resources/llmops_checklist.md) |
 | **M20** | LLMOps & Observability with MLflow | [`M20_LLMOps_and_Observability.pptx`](week-05/slides/M20_LLMOps_and_Observability.pptx) • [`02_mlflow_tracing.ipynb`](week-05/notebooks/02_mlflow_tracing.ipynb) | [`week5_quiz.md`](week-05/quizzes/week5_quiz.md) |
 
-## Section 9: Real-World Projects & Production Capstone `[Builder Track]`
+## Section 9: AWS Bedrock & Cloud GenAI Engineering `[Builder Track]`
+| Topic | AWS Services Covered | Code & Policy Files |
+| :--- | :--- | :--- |
+| **IAM, Security & Cross-Region Profiles** | AWS IAM Roles, SSO, PrivateLink | [`iam_least_privilege_policy.json`](aws-bedrock-deep-dive/iam_least_privilege_policy.json) |
+| **Streaming, Prompt Caching & Batch** | Bedrock `converse_stream()`, `cachePoint`, Backoff | [`01_bedrock_streaming_and_caching.py`](aws-bedrock-deep-dive/01_bedrock_streaming_and_caching.py) |
+| **Managed RAG Knowledge Bases** | Amazon S3 + `bedrock-agent-runtime` | [`02_bedrock_knowledge_base_rag.py`](aws-bedrock-deep-dive/02_bedrock_knowledge_base_rag.py) |
+| **Bedrock Agents & Lambda Action Groups** | Amazon Bedrock Agents + AWS Lambda | [`04_bedrock_agent_lambda_handler.py`](aws-bedrock-deep-dive/04_bedrock_agent_lambda_handler.py) |
+| **Native Bedrock Guardrails API** | `guardrailConfig` & `apply_guardrail()` | [`03_bedrock_guardrails_api.py`](aws-bedrock-deep-dive/03_bedrock_guardrails_api.py) |
+| **Cloud Deployment & Monitoring** | Amazon ECR, App Runner / ECS Fargate, Secrets Manager, CloudWatch | [`aws_deploy_commands.sh`](aws-bedrock-deep-dive/aws_deploy_commands.sh) |
+
+## Section 10: Real-World Projects & Production Capstone `[Builder Track]`
 | Track / Module | Deliverable | Folder |
 | :--- | :--- | :--- |
 | **Mini-Projects 1–3** | Autonomous Research Agent, CSV Campaign Analyst, Code-Review Multi-Agent | [`projects/`](projects/README.md) |

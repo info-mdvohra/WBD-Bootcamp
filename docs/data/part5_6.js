@@ -439,7 +439,7 @@ def route_review(state: ResearchState):
       track: "builder",
       lead: "A clean prompt harness combines deterministic input guardrails (blocking prompt injections and masking emails to [REDACTED_EMAIL]) with safe Bedrock invocation so untrusted user text never compromises your model.",
       stamp: "Last updated: Dec 2026 · Reusable in Week 5 Lab & Week 6 FastAPI Capstone",
-      bridge: "Notice how this exact 10-line guardrail harness appears in both Week 5 (`lab5_solution.py`) and our Week 6 FastAPI Capstone (`app.py`, verified by `pytest`)!",
+      bridge: "Notice how this exact 10-line guardrail harness appears in both Week 5 (<code>lab5_solution.py</code>) and our Week 6 FastAPI Capstone (<code>app.py</code>, verified by <code>pytest</code>)!",
       sections: [
         {
           heading: "Testing the guardrail harness on PII and prompt injection",

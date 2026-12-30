@@ -6,101 +6,103 @@
 
 window.BOOTCAMP_DIAGRAMS = {
   learningPath: `
-    <svg viewBox="0 0 760 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="8-Part Learning Path from GenAI Foundations to Production Capstone">
+    <svg viewBox="0 0 760 595" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="9-Part Learning Path from GenAI Foundations through AWS Bedrock Cloud Stack to Production Capstone">
       <defs>
         <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
           <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
         </marker>
       </defs>
-      <!-- Row 1: Parts 1 to 4 -->
       <g font-family="Inter, sans-serif">
-        <rect x="16" y="20" width="166" height="175" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-        <rect x="16" y="20" width="166" height="34" rx="10" fill="#0f3057"/>
-        <text x="99" y="42" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">1. Foundations (No-Code)</text>
-        <text x="28" y="74" fill="#334155" font-size="10.5">00 Overview &amp; Path</text>
-        <text x="28" y="94" fill="#334155" font-size="10.5">01 What is GenAI</text>
-        <text x="28" y="114" fill="#334155" font-size="10.5">02 How LLMs Work</text>
-        <text x="28" y="134" fill="#334155" font-size="10.5">03 GenAI vs Agentic AI</text>
-        <text x="28" y="154" fill="#334155" font-size="10.5">04 Prompt Engineering</text>
-        <text x="28" y="178" fill="#059669" font-size="10" font-weight="700">⚡ Quiz (5 Qs)</text>
+        <!-- Row 1: Parts 1 to 3 -->
+        <rect x="16" y="16" width="224" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+        <rect x="16" y="16" width="224" height="32" rx="10" fill="#0f3057"/>
+        <text x="128" y="37" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">1. Foundations (No-Code)</text>
+        <text x="28" y="66" fill="#334155" font-size="10.5">00–02 GenAI &amp; How LLMs Work</text>
+        <text x="28" y="86" fill="#334155" font-size="10.5">03 GenAI vs Agents vs Agentic AI</text>
+        <text x="28" y="106" fill="#334155" font-size="10.5">04 Prompt Engineering Mastery</text>
+        <text x="28" y="162" fill="#059669" font-size="10" font-weight="700">5 Lessons · ⚡ Quiz (5 Qs)</text>
 
-        <line x1="182" y1="107" x2="202" y2="107" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+        <line x1="240" y1="97" x2="266" y2="97" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
 
-        <rect x="204" y="20" width="166" height="175" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-        <rect x="204" y="20" width="166" height="34" rx="10" fill="#1e6091"/>
-        <text x="287" y="42" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">2. Python &amp; Bedrock</text>
-        <text x="216" y="74" fill="#334155" font-size="10.5">05 Python &amp; .env Setup</text>
-        <text x="216" y="94" fill="#334155" font-size="10.5">06 Python &amp; Pydantic</text>
-        <text x="216" y="114" fill="#334155" font-size="10.5">07 Bedrock Converse API</text>
-        <text x="216" y="134" fill="#334155" font-size="10.5">08 Structured JSON</text>
-        <text x="216" y="154" fill="#334155" font-size="10.5">09 Project: CLI Chatbot</text>
-        <text x="216" y="178" fill="#059669" font-size="10" font-weight="700">⚡ Quiz (5 Qs)</text>
+        <rect x="268" y="16" width="224" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+        <rect x="268" y="16" width="224" height="32" rx="10" fill="#1e6091"/>
+        <text x="380" y="37" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">2. Python &amp; AWS Bedrock</text>
+        <text x="280" y="66" fill="#334155" font-size="10.5">05–06 Setup, Python &amp; Pydantic</text>
+        <text x="280" y="86" fill="#334155" font-size="10.5">07 Bedrock Converse &amp; Databricks</text>
+        <text x="280" y="106" fill="#334155" font-size="10.5">08–09 JSON &amp; CLI Chatbot Project</text>
+        <text x="280" y="162" fill="#059669" font-size="10" font-weight="700">5 Lessons · ⚡ Quiz (5 Qs)</text>
 
-        <line x1="370" y1="107" x2="390" y2="107" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+        <line x1="492" y1="97" x2="518" y2="97" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
 
-        <rect x="392" y="20" width="166" height="175" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-        <rect x="392" y="20" width="166" height="34" rx="10" fill="#0d9488"/>
-        <text x="475" y="42" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">3. Enterprise RAG</text>
-        <text x="404" y="74" fill="#334155" font-size="10.5">10 Why RAG?</text>
-        <text x="404" y="94" fill="#334155" font-size="10.5">11 PDF Chunking</text>
-        <text x="404" y="114" fill="#334155" font-size="10.5">12 Titan V2 &amp; FAISS/DBX</text>
-        <text x="404" y="134" fill="#334155" font-size="10.5">13 Hybrid &amp; Adaptive RAG</text>
-        <text x="404" y="154" fill="#334155" font-size="10.5">14 Project: Cited RAG</text>
-        <text x="404" y="178" fill="#059669" font-size="10" font-weight="700">⚡ Quiz (5 Qs)</text>
+        <rect x="520" y="16" width="224" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+        <rect x="520" y="16" width="224" height="32" rx="10" fill="#0d9488"/>
+        <text x="632" y="37" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">3. Enterprise RAG</text>
+        <text x="532" y="66" fill="#334155" font-size="10.5">10–11 Why RAG &amp; PDF Chunking</text>
+        <text x="532" y="86" fill="#334155" font-size="10.5">12 Titan V2 &amp; FAISS / Databricks VS</text>
+        <text x="532" y="106" fill="#334155" font-size="10.5">13–14 Hybrid, Adaptive &amp; Cited RAG</text>
+        <text x="532" y="162" fill="#059669" font-size="10" font-weight="700">5 Lessons · ⚡ Quiz (5 Qs)</text>
 
-        <line x1="558" y1="107" x2="578" y2="107" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+        <path d="M 632 178 L 632 198 L 128 198 L 128 214" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
 
-        <rect x="580" y="20" width="166" height="175" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-        <rect x="580" y="20" width="166" height="34" rx="10" fill="#2563eb"/>
-        <text x="663" y="42" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">4. LangChain Agents</text>
-        <text x="592" y="74" fill="#334155" font-size="10.5">15 Tool Calling Basics</text>
-        <text x="592" y="94" fill="#334155" font-size="10.5">16 Pydantic &amp; Errors</text>
-        <text x="592" y="114" fill="#334155" font-size="10.5">17 Memory &amp; Trimming</text>
-        <text x="592" y="134" fill="#334155" font-size="10.5">18 Project: ReAct Agent</text>
-        <text x="592" y="178" fill="#059669" font-size="10" font-weight="700">⚡ Quiz (5 Qs)</text>
+        <!-- Row 2: Parts 4 to 6 -->
+        <rect x="16" y="216" width="224" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+        <rect x="16" y="216" width="224" height="32" rx="10" fill="#2563eb"/>
+        <text x="128" y="237" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">4. LangChain Agents</text>
+        <text x="28" y="266" fill="#334155" font-size="10.5">15–16 Tool Calling &amp; Pydantic</text>
+        <text x="28" y="286" fill="#334155" font-size="10.5">17 Memory &amp; Context Trimming</text>
+        <text x="28" y="306" fill="#334155" font-size="10.5">18 Project: ReAct CPM Agent</text>
+        <text x="28" y="362" fill="#059669" font-size="10" font-weight="700">4 Lessons · ⚡ Quiz (5 Qs)</text>
 
-        <!-- Downward snake connector -->
-        <path d="M 663 195 L 663 222 L 99 222 L 99 250" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+        <line x1="240" y1="297" x2="266" y2="297" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
 
-        <!-- Row 2: Parts 5 to 8 -->
-        <rect x="16" y="252" width="166" height="180" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-        <rect x="16" y="252" width="166" height="34" rx="10" fill="#4f46e5"/>
-        <text x="99" y="274" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">5. LangGraph &amp; MCP</text>
-        <text x="28" y="306" fill="#334155" font-size="10.5">19 StateGraph Essentials</text>
-        <text x="28" y="326" fill="#334155" font-size="10.5">20 Supervisor–Worker</text>
-        <text x="28" y="346" fill="#334155" font-size="10.5">21 HITL &amp; Debugging</text>
-        <text x="28" y="366" fill="#334155" font-size="10.5">22 FastMCP Server</text>
-        <text x="28" y="386" fill="#334155" font-size="10.5">23 Project: Multi-Agent</text>
-        <text x="28" y="414" fill="#059669" font-size="10" font-weight="700">⚡ Quiz (5 Qs)</text>
+        <rect x="268" y="216" width="224" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+        <rect x="268" y="216" width="224" height="32" rx="10" fill="#4f46e5"/>
+        <text x="380" y="237" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">5. LangGraph &amp; MCP</text>
+        <text x="280" y="266" fill="#334155" font-size="10.5">19–20 StateGraph &amp; Multi-Agent</text>
+        <text x="280" y="286" fill="#334155" font-size="10.5">21 HITL Checkpoints &amp; Debugging</text>
+        <text x="280" y="306" fill="#334155" font-size="10.5">22–23 FastMCP &amp; Projects</text>
+        <text x="280" y="362" fill="#059669" font-size="10" font-weight="700">5 Lessons · ⚡ Quiz (5 Qs)</text>
 
-        <line x1="182" y1="342" x2="202" y2="342" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+        <line x1="492" y1="297" x2="518" y2="297" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
 
-        <rect x="204" y="252" width="166" height="180" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-        <rect x="204" y="252" width="166" height="34" rx="10" fill="#d97706"/>
-        <text x="287" y="274" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">6. Loops &amp; Guardrails</text>
-        <text x="216" y="306" fill="#334155" font-size="10.5">24 Loop Engineering</text>
-        <text x="216" y="326" fill="#334155" font-size="10.5">25 PII &amp; Bedrock Guardrails</text>
-        <text x="216" y="346" fill="#334155" font-size="10.5">26 Project: Safe Harness</text>
-        <text x="216" y="414" fill="#059669" font-size="10" font-weight="700">⚡ Quiz (5 Qs)</text>
+        <rect x="520" y="216" width="224" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+        <rect x="520" y="216" width="224" height="32" rx="10" fill="#d97706"/>
+        <text x="632" y="237" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">6. Loops &amp; Guardrails</text>
+        <text x="532" y="266" fill="#334155" font-size="10.5">24 Verifiers &amp; Stop Conditions</text>
+        <text x="532" y="286" fill="#334155" font-size="10.5">25 PII, Injection &amp; Guardrails</text>
+        <text x="532" y="306" fill="#334155" font-size="10.5">26 Project: Safe Harness</text>
+        <text x="532" y="362" fill="#059669" font-size="10" font-weight="700">3 Lessons · ⚡ Quiz (5 Qs)</text>
 
-        <line x1="370" y1="342" x2="390" y2="342" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+        <path d="M 632 378 L 632 398 L 128 398 L 128 414" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
 
-        <rect x="392" y="252" width="166" height="180" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-        <rect x="392" y="252" width="166" height="34" rx="10" fill="#7c3aed"/>
-        <text x="475" y="274" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">7. Eval &amp; LLMOps</text>
-        <text x="404" y="306" fill="#334155" font-size="10.5">27 Golden Set &amp; RAGAS</text>
-        <text x="404" y="326" fill="#334155" font-size="10.5">28 Unity Catalog Gov.</text>
-        <text x="404" y="346" fill="#334155" font-size="10.5">29 MLflow Observability</text>
-        <text x="404" y="414" fill="#059669" font-size="10" font-weight="700">⚡ Quiz (5 Qs)</text>
+        <!-- Row 3: Parts 7 to 9 -->
+        <rect x="16" y="416" width="224" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+        <rect x="16" y="416" width="224" height="32" rx="10" fill="#7c3aed"/>
+        <text x="128" y="437" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">7. Eval, Governance &amp; MLflow</text>
+        <text x="28" y="466" fill="#334155" font-size="10.5">27 Golden Eval Set &amp; RAGAS</text>
+        <text x="28" y="486" fill="#334155" font-size="10.5">28 Databricks Unity Catalog</text>
+        <text x="28" y="506" fill="#334155" font-size="10.5">29 MLflow LLMOps Tracking</text>
+        <text x="28" y="562" fill="#059669" font-size="10" font-weight="700">3 Lessons · ⚡ Quiz (5 Qs)</text>
 
-        <line x1="558" y1="342" x2="578" y2="342" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+        <line x1="240" y1="497" x2="266" y2="497" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
 
-        <rect x="580" y="252" width="166" height="180" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-        <rect x="580" y="252" width="166" height="34" rx="10" fill="#059669"/>
-        <text x="663" y="274" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">8. Production Capstone</text>
-        <text x="592" y="306" fill="#334155" font-size="10.5">30 FastAPI, Docker, Pytest</text>
-        <text x="592" y="326" fill="#334155" font-size="10.5">31 Demo Day &amp; Certs</text>
-        <text x="592" y="414" fill="#059669" font-size="10" font-weight="700">⚡ Final Quiz (5 Qs)</text>
+        <rect x="268" y="416" width="224" height="162" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8"/>
+        <rect x="268" y="416" width="224" height="32" rx="10" fill="#ea580c"/>
+        <text x="380" y="437" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">8. AWS Bedrock &amp; Cloud</text>
+        <text x="280" y="466" fill="#334155" font-size="10.5">30–31 IAM, Streaming &amp; Caching</text>
+        <text x="280" y="486" fill="#334155" font-size="10.5">32–33 S3 KB, Agents &amp; Lambda</text>
+        <text x="280" y="506" fill="#334155" font-size="10.5">34–35 Guardrails API, ECR/ECS/CW</text>
+        <text x="280" y="562" fill="#ea580c" font-size="10" font-weight="700">6 Lessons · ⚡ Quiz (5 Qs)</text>
+
+        <line x1="492" y1="497" x2="518" y2="497" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+
+        <rect x="520" y="416" width="224" height="162" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+        <rect x="520" y="416" width="224" height="32" rx="10" fill="#059669"/>
+        <text x="632" y="437" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">9. Production Capstone</text>
+        <text x="532" y="466" fill="#334155" font-size="10.5">36 FastAPI, Docker, ECR &amp; Pytest</text>
+        <text x="532" y="486" fill="#334155" font-size="10.5">37 Demo Day, 100-Pt Rubric &amp;</text>
+        <text x="532" y="504" fill="#334155" font-size="10.5">    AWS / Databricks Certs</text>
+        <text x="532" y="562" fill="#059669" font-size="10" font-weight="700">2 Lessons · ⚡ Final Quiz (5 Qs)</text>
       </g>
     </svg>
   `,
@@ -425,6 +427,66 @@ window.BOOTCAMP_DIAGRAMS = {
         <rect x="415" y="134" width="255" height="62" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
         <text x="542" y="159" fill="#5b21b6" font-size="12" font-weight="700">RAGAS + Golden Dataset (15 Qs)</text>
         <text x="542" y="179" fill="#4c1d95" font-size="10.5">Faithfulness · Relevance · Precision · Recall</text>
+      </g>
+    </svg>
+  `,
+
+  awsCloudStack: `
+    <svg viewBox="0 0 740 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Enterprise AWS GenAI Cloud Stack: IAM, App Runner/ECS, Bedrock, S3 Knowledge Bases, Lambda Action Groups, Secrets Manager, and CloudWatch">
+      <defs>
+        <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c"/>
+        </marker>
+      </defs>
+      <g font-family="Inter, sans-serif" text-anchor="middle">
+        <!-- AWS Account Boundary -->
+        <rect x="12" y="10" width="716" height="230" rx="14" fill="#fffbf5" stroke="#fdba74" stroke-width="1.8" stroke-dasharray="6,4"/>
+        <text x="28" y="30" text-anchor="start" fill="#c2410c" font-size="11" font-weight="700">AWS VPC / PRIVATE ACCOUNT (IAM-SECURED)</text>
+
+        <!-- Compute: App Runner / ECS + ECR -->
+        <rect x="28" y="46" width="166" height="84" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+        <text x="111" y="72" fill="#1e3a8a" font-size="12" font-weight="700">App Runner / ECS Fargate</text>
+        <text x="111" y="90" fill="#334155" font-size="10">FastAPI + Docker (from ECR)</text>
+        <text x="111" y="107" fill="#059669" font-size="10" font-weight="600">IAM Task Role (Zero Keys!)</text>
+
+        <line x1="194" y1="88" x2="230" y2="88" stroke="#ea580c" stroke-width="2" marker-end="url(#arrA)"/>
+
+        <!-- Center: Amazon Bedrock Hub -->
+        <rect x="232" y="42" width="256" height="94" rx="10" fill="#0f3057"/>
+        <text x="360" y="65" fill="#ffffff" font-size="13" font-weight="700">Amazon Bedrock Hub</text>
+        <rect x="246" y="76" width="108" height="22" rx="4" fill="#1e6091"/>
+        <text x="300" y="91" fill="#fff" font-size="9.8" font-weight="600">Converse + Stream</text>
+        <rect x="366" y="76" width="108" height="22" rx="4" fill="#1e6091"/>
+        <text x="420" y="91" fill="#fff" font-size="9.8" font-weight="600">Guardrails API</text>
+        <rect x="246" y="104" width="108" height="22" rx="4" fill="#ea580c"/>
+        <text x="300" y="119" fill="#fff" font-size="9.8" font-weight="600">Knowledge Bases</text>
+        <rect x="366" y="104" width="108" height="22" rx="4" fill="#ea580c"/>
+        <text x="420" y="119" fill="#fff" font-size="9.8" font-weight="600">Bedrock Agents</text>
+
+        <line x1="488" y1="70" x2="526" y2="70" stroke="#ea580c" stroke-width="2" marker-end="url(#arrA)"/>
+        <line x1="488" y1="112" x2="526" y2="112" stroke="#ea580c" stroke-width="2" marker-end="url(#arrA)"/>
+
+        <!-- Right: S3 & Lambda -->
+        <rect x="528" y="42" width="184" height="44" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+        <text x="620" y="61" fill="#065f46" font-size="11.5" font-weight="700">Amazon S3 + Vectors</text>
+        <text x="620" y="76" fill="#047857" font-size="9.8">Rate Cards · OpenSearch / S3</text>
+
+        <rect x="528" y="94" width="184" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+        <text x="620" y="113" fill="#92400e" font-size="11.5" font-weight="700">AWS Lambda Actions</text>
+        <text x="620" y="128" fill="#78350f" font-size="9.8">lookup_campaign · calc_cpm</text>
+
+        <!-- Bottom: Operations & Security -->
+        <rect x="28" y="160" width="212" height="62" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+        <text x="134" y="185" fill="#5b21b6" font-size="11.5" font-weight="700">AWS Secrets Manager &amp; IAM</text>
+        <text x="134" y="204" fill="#4c1d95" font-size="10">Least-Privilege · No .env in Prod</text>
+
+        <rect x="264" y="160" width="212" height="62" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+        <text x="370" y="185" fill="#1e3a8a" font-size="11.5" font-weight="700">Amazon CloudWatch</text>
+        <text x="370" y="204" fill="#334155" font-size="10">Token Alarms · Throttle &amp; Latency</text>
+
+        <rect x="500" y="160" width="212" height="62" rx="9" fill="#f0fdf4" stroke="#059669" stroke-width="1.5"/>
+        <text x="606" y="185" fill="#065f46" font-size="11.5" font-weight="700">Databricks Lakehouse</text>
+        <text x="606" y="204" fill="#047857" font-size="10">Unity Catalog · Vector Search · MLflow</text>
       </g>
     </svg>
   `,
