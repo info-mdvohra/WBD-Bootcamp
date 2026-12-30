@@ -28,7 +28,30 @@ Welcome to the **WBD – GenAI & Agentic AI Bootcamp**. This curriculum is struc
 
 ---
 
-## Quick Setup
+## Deploy Everything on Render (Unified Portal + Live AI Playground + Downloads)
+
+This repository includes a complete **Render Blueprint** ([`render.yaml`](render.yaml)) and unified FastAPI app ([`server.py`](server.py)) that deploys **everything together as one live web application**:
+- Interactive **9-Part, 38-Lesson Tutorial Portal** with 9 Section Quizzes (`/`)
+- Live **Guardrailed AI Playground** (`/api/ask` — runs in Grounded WBD Demo Mode immediately, and automatically switches to live **AWS Bedrock Converse** when you add AWS credentials)
+- **Resource & Downloads Hub** (`/downloads/...` — all 109 slides, notebooks, labs, AWS scripts, datasets & PDFs)
+
+### Steps to Deploy on Render.com (Free Tier)
+1. Go to [dashboard.render.com](https://dashboard.render.com/) → click **New +** → **Blueprint** (or **Web Service**).
+2. Connect your GitHub repo **`info-mdvohra/WBD-Bootcamp`** (branch `main`).
+3. Render automatically reads **`render.yaml`** (`buildCommand: pip install -r requirements-render.txt`, `startCommand: uvicorn server:app --host 0.0.0.0 --port $PORT`, `healthCheckPath: /api/health`).
+4. *(Optional for live AWS Bedrock calls)* In Render **Environment**, add `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`. Without them, the AI Playground still works cleanly in Grounded WBD Demo Mode!
+5. Click **Apply / Create Web Service** — your unified bootcamp portal will be live in ~1 minute.
+
+### Run Unified App Locally
+```bash
+pip install -r requirements-render.txt
+uvicorn server:app --reload --port 8000
+# Open http://127.0.0.1:8000
+```
+
+---
+
+## Quick Local Lab Setup (All Weeks)
 ```bash
 python -m venv .venv
 # Windows PowerShell: .venv\Scripts\Activate.ps1
